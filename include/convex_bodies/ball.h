@@ -19,8 +19,8 @@
 template <typename Point>
 class Ball{
 public:
-    typedef Point PointType;
-    typedef typename Point::FT NT;
+    typedef Point PointType; 
+    typedef typename Point::FT NT; //Point looks into FT ie Field Type name it as NT 
     typedef typename std::vector<NT>::iterator viterator;
     typedef Eigen::Matrix<NT,Eigen::Dynamic,1> VT;
     typedef Eigen::Matrix<NT,Eigen::Dynamic,Eigen::Dynamic> MT;
